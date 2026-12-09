@@ -32,7 +32,7 @@ const melissa = {
   empresa: "@Lissa.labs",
   cor_favorita: "#FF69B4",
   superpoder: "Transformar matemática, arte e estética em interfaces 📐🎨✨",
-  estudando: ["Arte generativa", "Programação criativa", "Ciência da Computação", "Machine Learning"],
+  estudando: ["Ciência da Computação (iniciando!) 🎓", "Arte generativa", "Programação criativa", "Machine Learning"],
   status: "Compilando... e arrasando em produção 💅"
 };
 ```
@@ -61,7 +61,9 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 
 <div align="center">
 
+<!--STACK:START-->
 <img src="https://skillicons.dev/icons?i=html,css,js,p5js,processing,ruby,rails,python,git,github,vscode,figma&perline=6" alt="Skills"/>
+<!--STACK:END-->
 
 </div>
 
@@ -92,6 +94,7 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 
 | Projeto | Sobre |
 | :--- | :--- |
+| 💼 **Sistema da Metas** | Desenvolvi o sistema da Metas |
 | 🎨 [**Estudos-criativos**](https://github.com/Melissalopesm/Estudos-criativos) | Curso *Programação Criativa* (Alexandre Villares & Monica Rizzolli) |
 | 🖼️ [**Integrated-Digital-Media-NYU-EDX**](https://github.com/Melissalopesm/Integrated-Digital-Media-NYU-EDX) | Meus estudos de código criativo |
 | ✏️ [**Processing**](https://github.com/Melissalopesm/Processing) | Experimentos e estudos em Processing |
@@ -129,7 +132,8 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 ## 🌱 Agora
 
 - 🔭 Explorando arte generativa e interação com **p5.js**
-- 📖 Aprofundando em Ciência da Computação e Machine Learning
+- 🎓 **Iniciando a graduação em Ciência da Computação**
+- 📖 De olho em Machine Learning e arte generativa
 - 🧪 Experimentando ideias no **Lissa.labs**
 - 💬 Pergunte-me sobre: *creative coding, front-end e como combinar bolsa com terminal*
 
