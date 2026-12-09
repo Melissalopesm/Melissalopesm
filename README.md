@@ -24,18 +24,11 @@
 
 ## 👩‍💻 `whoami`
 
-```js
-const melissa = {
-  nome: "Melissa Lopes",
-  base: "São Paulo, Brasil 🇧🇷",
-  papel: ["Web Developer", "Creative Coder"],
-  empresa: "@Lissa.labs",
-  cor_favorita: "#FF69B4",
-  superpoder: "Transformar matemática, arte e estética em interfaces 📐🎨✨",
-  estudando: ["Ciência da Computação (iniciando!) 🎓", "Arte generativa", "Programação criativa", "Machine Learning"],
-  status: "Compilando... e arrasando em produção 💅"
-};
-```
+<div align="center">
+
+<img src="assets/whoami.svg" alt="Quem sou eu: Melissa Lopes, web developer e creative coder em São Paulo, estudando Ciência da Computação" />
+
+</div>
 
 > 💬 *"Um bom código é como uma boa peça-chave do guarda-roupa: funcional, atemporal e combina com tudo."*
 
