@@ -3,7 +3,10 @@ import os
 from xml.sax.saxutils import escape
 
 OUT = os.environ.get("OUT", "assets/whoami.svg")
-KEY, STR, PUN, KW, ID = "#FFB3D6", "#FFFFFF", "#FFC9E2", "#FFB3D6", "#FFD6EA"
+if os.environ.get("TEMA") == "claro":  # para o tema claro do GitHub: mesmos tons de rosa, escurecidos
+    KEY, STR, PUN, KW, ID = "#D81B7B", "#2A1020", "#9C6A83", "#D81B7B", "#E0529A"
+else:  # tema escuro (original)
+    KEY, STR, PUN, KW, ID = "#FFB3D6", "#FFFFFF", "#FFC9E2", "#FFB3D6", "#FFD6EA"
 
 def s(t): return ("str", t)
 def k(t): return ("key", t)
