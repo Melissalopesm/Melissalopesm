@@ -62,7 +62,7 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 <div align="center">
 
 <!--STACK:START-->
-<img src="https://skillicons.dev/icons?i=html,css,js,p5js,processing,ts,postgres,ruby,rails,python,git,github,vscode,figma,py&perline=6" alt="Skills"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,p5js,processing,ts,postgres,ruby,rails,python,git,github,vscode,figma&perline=6" alt="Skills"/>
 <!--STACK:END-->
 
 </div>

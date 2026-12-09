@@ -4,7 +4,7 @@ import json, os, re, urllib.request
 USER = "Melissalopesm"
 ICONS = {
     "HTML": "html", "CSS": "css", "SCSS": "sass", "JavaScript": "js", "TypeScript": "ts",
-    "Ruby": "ruby", "Python": "py", "Jupyter Notebook": "py", "Java": "java", "C": "c",
+    "Ruby": "ruby", "Python": "python", "Jupyter Notebook": "python", "Java": "java", "C": "c",
     "C++": "cpp", "C#": "cs", "PHP": "php", "Go": "go", "Rust": "rust", "Kotlin": "kotlin",
     "Swift": "swift", "Dart": "dart", "Shell": "bash", "Processing": "processing",
     "Solidity": "solidity", "Vue": "vue", "Dockerfile": "docker", "PLpgSQL": "postgres",
