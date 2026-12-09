@@ -62,16 +62,16 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 <div align="center">
 
 <!--STACK:START-->
-<img src="https://skillicons.dev/icons?i=html,css,js,p5js,processing,ruby,rails,python,git,github,vscode,figma,py&perline=6" alt="Skills"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,p5js,processing,ts,postgres,ruby,rails,python,git,github,vscode,figma,py&perline=6" alt="Skills"/>
 <!--STACK:END-->
 
 </div>
 
 | 💻 Front-end | 🎨 Creative Coding | ⚙️ Back-end & Outros |
 | :--- | :--- | :--- |
-| HTML5, CSS3, JavaScript | p5.js, Processing | Ruby on Rails |
+| HTML5, CSS3, JavaScript, TypeScript | p5.js, Processing | Ruby on Rails, PostgreSQL |
 | Layouts responsivos | Matter.js (física 2D) | Python |
-| Acessibilidade & UI | Arte generativa | Git & GitHub |
+| Acessibilidade & UI | Arte generativa | Git & GitHub, Sistemas ERP |
 
 ---
 
@@ -94,7 +94,7 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 
 | Projeto | Sobre |
 | :--- | :--- |
-| 💼 **Sistema da Metas** | Desenvolvi o sistema da Metas |
+| 💼 **Metas Trading ERP** | Sistema ERP da Metas Trading que desenvolvi (JavaScript, TypeScript, HTML/CSS e PostgreSQL) · *repositório privado* |
 | 🎨 [**Estudos-criativos**](https://github.com/Melissalopesm/Estudos-criativos) | Curso *Programação Criativa* (Alexandre Villares & Monica Rizzolli) |
 | 🖼️ [**Integrated-Digital-Media-NYU-EDX**](https://github.com/Melissalopesm/Integrated-Digital-Media-NYU-EDX) | Meus estudos de código criativo |
 | ✏️ [**Processing**](https://github.com/Melissalopesm/Processing) | Experimentos e estudos em Processing |

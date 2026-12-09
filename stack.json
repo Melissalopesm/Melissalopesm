@@ -1,4 +1,19 @@
 {
   "_comentario": "Ícones fixos (sempre aparecem). As linguagens dos seus repositórios são adicionadas automaticamente. IDs: https://skillicons.dev",
-  "fixos": ["html", "css", "js", "p5js", "processing", "ruby", "rails", "python", "git", "github", "vscode", "figma"]
+  "fixos": [
+    "html",
+    "css",
+    "js",
+    "p5js",
+    "processing",
+    "ts",
+    "postgres",
+    "ruby",
+    "rails",
+    "python",
+    "git",
+    "github",
+    "vscode",
+    "figma"
+  ]
 }
