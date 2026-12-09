@@ -90,6 +90,10 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 .key{animation:ky 4s ease-in-out infinite}
 @keyframes ky{0%%,100%%{fill:#ff4fa3}33%%{fill:#a855f7}66%%{fill:#22d3ee}}
 .neon{animation:ne 5s infinite}
+.sw{transform-box:fill-box;transform-origin:50%% 0;animation:sw 3.2s ease-in-out infinite}
+@keyframes sw{0%%,100%%{transform:rotate(-4deg)}50%%{transform:rotate(4deg)}}
+.cl{animation:drift 30s linear infinite}
+@keyframes drift{from{transform:translateX(-70px)}to{transform:translateX(250px)}}
 @keyframes ne{0%%,18%%,22%%,60%%,64%%,100%%{opacity:1}20%%,62%%{opacity:.35}}
 </style></defs>""" % color)
 a(f'<rect width="{W}" height="{H}" rx="24" fill="url(#wall)"/>')
@@ -98,21 +102,25 @@ a('<g stroke="#FF69B4" stroke-opacity=".07" fill="none">' + "".join(f'<path d="M
 # janela com céu noturno
 a('<rect x="46" y="56" width="168" height="170" rx="10" fill="#2a1245" stroke="#c9a6e8" stroke-width="4"/><rect x="54" y="64" width="152" height="154" rx="6" fill="url(#sky)"/>')
 a('<circle cx="170" cy="100" r="17" fill="#FFF3C4"/><circle cx="178" cy="95" r="15" fill="#0b1034"/>')
+a('<clipPath id="wclip"><rect x="54" y="64" width="152" height="154" rx="6"/></clipPath><g clip-path="url(#wclip)">'
+  + "".join(f'<g transform="translate(0 {cy})"><g class="cl" style="animation-duration:{dur}s;animation-delay:-{dl}s"><ellipse cx="0" cy="0" rx="20" ry="7" fill="#fff" opacity=".95"/><ellipse cx="-10" cy="-5" rx="10" ry="8" fill="#fff" opacity=".95"/><ellipse cx="9" cy="-7" rx="12" ry="9" fill="#fff" opacity=".95"/></g></g>'
+            for cy, dur, dl in ((92, 26, 9), (128, 38, 20), (160, 32, 3))) + '</g>')
 for i in range(16):
     x, y = rnd.randint(62, 198), rnd.randint(70, 150)
-    a(f'<circle class="tw" style="animation-delay:{rnd.random()*3:.1f}s" cx="{x}" cy="{y}" r="1.6" fill="#fff"/>')
+    a(f'<circle class="tw" style="animation-delay:{rnd.random()*3:.1f}s" cx="{x}" cy="{y}" r="2.2" fill="#FF8CC6"/>')
 a('<path d="M54 218L54 196L68 196L68 176L84 176L84 192L98 192L98 168L112 168L112 190L128 190L128 180L142 180L142 196L156 196L156 172L170 172L170 194L206 194L206 218Z" fill="#1a0b3a"/>')
 a('<path d="M130 64V218M54 141H206" stroke="#c9a6e8" stroke-width="3"/>')
 # letreiro neon
-a('<g class="neon" filter="url(#glow)"><text x="500" y="92" text-anchor="middle" font-size="46" font-style="italic" font-weight="600" fill="none" stroke="#FF4FA3" stroke-width="2.4" letter-spacing="6">ateliê</text></g>')
-a('<text x="500" y="112" text-anchor="middle" font-size="12" letter-spacing="6" fill="#FFB6D9">MELISSA LOPES</text>')
+NEON = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "letreiro.json"), encoding="utf-8"))
+a(f'<g class="neon" filter="url(#glow)"><path transform="translate({500-NEON["m"]["w"]/2:.1f} 84)" d="{NEON["m"]["d"]}" fill="none" stroke="#FF4FA3" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>')
+a(f'<path transform="translate({500-NEON["a"]["w"]/2:.1f} 114)" d="{NEON["a"]["d"]}" fill="#C2185B"/>')
 # cabideiro com vestidos
 a('<path d="M58 452V262M206 452V262M52 262H212" stroke="#d9c2ee" stroke-width="5" stroke-linecap="round"/>')
 pal = ["#FF69B4", "#C084FC", "#22D3EE", "#FF9DCB", "#A855F7", "#FF4FA3"]
 for k in range(6):
     x = 76 + k * 24
     h = 62 + (k * 17) % 38
-    a(f'<path d="M{x} 256V262" stroke="#d9c2ee" stroke-width="2"/><path d="M{x-5} 266L{x+5} 266L{x+12} {266+h}L{x-12} {266+h}Z" fill="{pal[k]}" opacity=".92"/>')
+    a(f'<g class="sw" style="animation-delay:-{k*0.55:.2f}s"><path d="M{x} 256V262" stroke="#d9c2ee" stroke-width="2"/><path d="M{x-5} 266L{x+5} 266L{x+12} {266+h}L{x-12} {266+h}Z" fill="{pal[k]}" opacity=".92"/></g>')
 # chão e tapete
 a('<rect x="0" y="452" width="1000" height="28" fill="#1a0b2e"/><ellipse cx="500" cy="462" rx="340" ry="12" fill="#FF69B4" opacity=".22"/>')
 # mesa
@@ -142,7 +150,7 @@ a("""<g><rect x="700" y="308" width="96" height="22" rx="6" fill="#FF8CC6"/>
 <circle cx="748" cy="238" r="7" fill="#E9D5FF"/><rect x="741" y="244" width="14" height="6" fill="#B58BE0"/>
 <circle cx="722" cy="318" r="4" fill="#fff" opacity=".8"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 9;0 0" dur="0.5s" repeatCount="indefinite"/><rect x="774" y="296" width="2.4" height="16" fill="#e8e8f0"/></g>
-<path d="M748 238Q790 200 780 300" fill="none" stroke="#FF4FA3" stroke-width="1.6"/></g>""")
+</g>""")
 # torre sob a mesa
 a('<rect class="rgb" x="700" y="356" width="76" height="96" rx="8" fill="#12081a" stroke="#ff4fa3" stroke-width="3"/>')
 for cy in (384, 424):
