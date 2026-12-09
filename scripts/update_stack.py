@@ -32,7 +32,7 @@ for lang, _ in sorted(detected.items(), key=lambda kv: -kv[1]):
     if icon and icon not in icons:
         icons.append(icon)
 
-block = ('<!--STACK:START-->\n<img src="https://skillicons.dev/icons?i=%s&perline=6" alt="Skills"/>\n<!--STACK:END-->'
+block = ('<!--STACK:START-->\n<img src="https://skillicons.dev/icons?i=%s&theme=light&perline=6" alt="Skills"/>\n<!--STACK:END-->'
          % ",".join(icons))
 text = open("README.md", encoding="utf-8").read()
 new = re.sub(r"<!--STACK:START-->.*?<!--STACK:END-->", block, text, flags=re.S)

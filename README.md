@@ -10,9 +10,9 @@
 
 <br/>
 
-![Localização](https://img.shields.io/badge/📍_São_Paulo-FF69B4?style=for-the-badge&labelColor=1a0f17)
-![Empresa](https://img.shields.io/badge/💼_Lissa.labs-FF1493?style=for-the-badge&labelColor=1a0f17)
-![Disponível](https://img.shields.io/badge/💌_Aberta_a_oportunidades-FFB6D9?style=for-the-badge&labelColor=1a0f17&logoColor=white)
+![Localização](https://img.shields.io/badge/📍_São_Paulo-FF69B4?style=for-the-badge&labelColor=ffc2dd)
+![Empresa](https://img.shields.io/badge/💼_Lissa.labs-FF1493?style=for-the-badge&labelColor=ffc2dd)
+![Disponível](https://img.shields.io/badge/💌_Aberta_a_oportunidades-FFB6D9?style=for-the-badge&labelColor=ffc2dd&logoColor=white)
 
 <a href="https://www.linkedin.com/in/melissalopesm/"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://twitter.com/melissalopesm"><img src="https://img.shields.io/badge/Twitter-FF1493?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/></a>
@@ -74,7 +74,7 @@ Um ateliê de moda montado num PC gamer, com a minha gatinha costureira de masco
 <div align="center">
 
 <!--STACK:START-->
-<img src="https://skillicons.dev/icons?i=html,css,js,p5js,processing,ts,postgres,ruby,rails,python,git,github,vscode,figma&perline=6" alt="Skills"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,p5js,processing,ts,postgres,ruby,rails,python,git,github,vscode,figma&theme=light&perline=6" alt="Skills"/>
 <!--STACK:END-->
 
 </div>
@@ -91,12 +91,11 @@ Um ateliê de moda montado num PC gamer, com a minha gatinha costureira de masco
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Melissalopesm&theme=radical" alt="Perfil"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Melissalopesm&theme=radical" alt="Estatísticas"/>
+<img src="assets/stats.svg" alt="Minhas estatísticas no GitHub" width="100%"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Melissalopesm&theme=dark&background=1A0F17&ring=FF1493&fire=FF69B4&currStreakLabel=FF69B4&currStreakNum=FFD1E8&sideNums=FFD1E8&sideLabels=FF69B4&dates=FFB6D9&border=FF69B4&hide_border=false" alt="Streak"/>
+<img src="https://streak-stats.demolab.com?user=Melissalopesm&background=FFE9F3&ring=E91E8C&fire=FF4FA3&currStreakLabel=D81B7A&currStreakNum=8A1250&sideNums=8A1250&sideLabels=D81B7A&dates=B03A78&border=FF8CC6&hide_border=false" alt="Streak"/>
 
 </div>
 
@@ -171,7 +170,7 @@ Tem um projeto, uma ideia ou só quer trocar referências de código e estilo? M
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Melissalopesm&label=Visitas&color=ff69b4&style=for-the-badge" alt="Contador de visitas"/>
+<img src="https://komarev.com/ghpvc/?username=Melissalopesm&label=Visitas&color=ff69b4&labelColor=ffc2dd&style=for-the-badge" alt="Contador de visitas"/>
 
 <img src="assets/footer.svg" alt="" width="100%"/>
 

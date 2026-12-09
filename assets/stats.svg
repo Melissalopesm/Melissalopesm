@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="Estatísticas do GitHub">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF5FA"/><stop offset="1" stop-color="#FFD9EA"/></linearGradient></defs>
+<style>text{font-family:"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<rect x="2" y="2" width="996" height="266" rx="22" fill="url(#bg)" stroke="#FF8CC6" stroke-width="2"/>
+<rect x="28" y="26" width="221" height="104" rx="16" fill="#FFFFFF" stroke="#FFB3D6"/>
+<text x="48" y="62" font-size="24">✨</text>
+<text x="48" y="104" font-size="38" font-weight="700" fill="#C2185B">12</text>
+<text x="48" y="122" font-size="13" fill="#D81B7A">contribuições no ano</text>
+<rect x="269" y="26" width="221" height="104" rx="16" fill="#FFFFFF" stroke="#FFB3D6"/>
+<text x="289" y="62" font-size="24">📂</text>
+<text x="289" y="104" font-size="38" font-weight="700" fill="#C2185B">8</text>
+<text x="289" y="122" font-size="13" fill="#D81B7A">repositórios públicos</text>
+<rect x="510" y="26" width="221" height="104" rx="16" fill="#FFFFFF" stroke="#FFB3D6"/>
+<text x="530" y="62" font-size="24">⭐</text>
+<text x="530" y="104" font-size="38" font-weight="700" fill="#C2185B">1</text>
+<text x="530" y="122" font-size="13" fill="#D81B7A">estrelas recebidas</text>
+<rect x="751" y="26" width="221" height="104" rx="16" fill="#FFFFFF" stroke="#FFB3D6"/>
+<text x="771" y="62" font-size="24">💗</text>
+<text x="771" y="104" font-size="38" font-weight="700" fill="#C2185B">32</text>
+<text x="771" y="122" font-size="13" fill="#D81B7A">seguidores</text>
+<text x="30" y="166" font-size="15" font-weight="700" fill="#C2185B">Linguagens mais usadas</text>
+<clipPath id="c"><rect x="30" y="178" width="940" height="16" rx="8"/></clipPath><g clip-path="url(#c)">
+<rect x="30.0" y="178" width="535.4" height="16" fill="#FF4FA3"/>
+<rect x="565.4" y="178" width="345.2" height="16" fill="#FF8CC6"/>
+<rect x="910.6" y="178" width="26.3" height="16" fill="#FFB3D6"/>
+<rect x="936.9" y="178" width="24.9" height="16" fill="#E91E8C"/>
+<rect x="961.8" y="178" width="8.2" height="16" fill="#FFD1E8"/>
+</g>
+<circle cx="36" cy="226" r="6" fill="#FF4FA3"/><text x="48" y="231" font-size="14" fill="#8A1250">Ruby 57%</text>
+<circle cx="148" cy="226" r="6" fill="#FF8CC6"/><text x="160" y="231" font-size="14" fill="#8A1250">HTML 37%</text>
+<circle cx="260" cy="226" r="6" fill="#FFB3D6"/><text x="272" y="231" font-size="14" fill="#8A1250">JavaScript 3%</text>
+<circle cx="420" cy="226" r="6" fill="#E91E8C"/><text x="432" y="231" font-size="14" fill="#8A1250">SCSS 3%</text>
+<circle cx="532" cy="226" r="6" fill="#FFD1E8"/><text x="544" y="231" font-size="14" fill="#8A1250">Python 1%</text>
+</svg>
