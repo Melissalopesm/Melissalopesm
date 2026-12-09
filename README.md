@@ -26,7 +26,7 @@
 
 <div align="center">
 
-<img src="assets/whoami.svg?v=4" alt="Quem sou eu: Melissa Lopes, web developer e creative coder em São Paulo, estudando Ciência da Computação" />
+<img src="assets/whoami.svg?v=3" alt="Quem sou eu: Melissa Lopes, web developer e creative coder em São Paulo, estudando Ciência da Computação" />
 
 </div>
 
