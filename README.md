@@ -59,11 +59,11 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 
 ## 🖥️ Meu ateliê gamer
 
-Um ateliê de moda montado num PC gamer: cada coluna da tela é um **rolo de tecido** e representa as minhas contribuições de uma semana no GitHub. O manequim muda de cor conforme o nível e o desenho se atualiza todo dia, sozinho. 🧵
+Um ateliê de moda montado num PC gamer, com a minha gatinha costureira de mascote. Cada coluna da tela é um **rolo de tecido** e representa as minhas contribuições de uma semana no GitHub. Se eu passo uma semana sem contribuir, a gatinha cai no sono. 😴 A imagem se atualiza todo dia, sozinha. 🧵
 
 <div align="center">
 
-<img src="assets/atelier.svg" alt="Ateliê de moda em um PC gamer, movido pelas minhas contribuições do GitHub" width="100%"/>
+<img src="assets/atelier.svg" alt="Ateliê de moda gamer com a gatinha costureira, movido pelas minhas contribuições do GitHub" width="100%"/>
 
 </div>
 

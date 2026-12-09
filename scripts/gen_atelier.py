@@ -30,15 +30,53 @@ level, color = LEVELS[0][1], LEVELS[0][2]
 for lim, name, col in LEVELS:
     if total >= lim: level, color = name, col
 
+
+def cat(cx, cy, scale, sleeping):
+    """Gatinha costureira (opção A). Dormindo quando passa uma semana sem contribuir."""
+    fur, belly, inner, line = "#FFE4F1", "#FFFFFF", "#FF9DCB", "#3a1030"
+    if sleeping:
+        eyes = ('<path d="M-34 -36Q-24 -28 -14 -36M14 -36Q24 -28 34 -36" fill="none" stroke="%s" stroke-width="3.5" stroke-linecap="round"/>' % line)
+        zzz = ('<g fill="#FFD1E8" font-weight="700" font-family="Segoe UI,Arial">'
+               '<text class="tw" x="52" y="-96" font-size="20">z</text>'
+               '<text class="tw" style="animation-delay:.8s" x="68" y="-118" font-size="26">Z</text>'
+               '<text class="tw" style="animation-delay:1.6s" x="88" y="-146" font-size="32">Z</text></g>')
+    else:
+        eyes = ('<ellipse cx="-24" cy="-38" rx="10" ry="12.5" fill="%s"/><ellipse cx="24" cy="-38" rx="10" ry="12.5" fill="%s"/>'
+                '<circle cx="-21" cy="-42" r="4" fill="#fff"/><circle cx="27" cy="-42" r="4" fill="#fff"/>'
+                '<circle cx="-27" cy="-33" r="2" fill="#fff"/><circle cx="21" cy="-33" r="2" fill="#fff"/>' % (line, line))
+        zzz = ""
+    return f"""<g transform="translate({cx},{cy}) scale({scale})">
+<path d="M44 74Q112 70 96 4" fill="none" stroke="{fur}" stroke-width="17" stroke-linecap="round"/>
+<ellipse cx="0" cy="42" rx="50" ry="54" fill="{fur}"/><ellipse cx="0" cy="52" rx="31" ry="37" fill="{belly}"/>
+<polygon points="-56,-62 -42,-122 -10,-84" fill="{fur}"/><polygon points="56,-62 42,-122 10,-84" fill="{fur}"/>
+<polygon points="-48,-70 -41,-105 -22,-82" fill="{inner}"/><polygon points="48,-70 41,-105 22,-82" fill="{inner}"/>
+<ellipse cx="0" cy="-38" rx="62" ry="52" fill="{fur}"/>
+{eyes}
+<ellipse cx="-42" cy="-22" rx="9" ry="5.5" fill="#FF8CC6" opacity=".55"/><ellipse cx="42" cy="-22" rx="9" ry="5.5" fill="#FF8CC6" opacity=".55"/>
+<path d="M-5 -24h10l-5 6z" fill="#FF6FB1"/><path d="M0 -18Q-2 -10 -9 -12M0 -18Q2 -10 9 -12" fill="none" stroke="{line}" stroke-width="2" stroke-linecap="round"/>
+<g stroke="{line}" stroke-width="1.5" opacity=".6"><path d="M-48 -24l-30 -6M-48 -18l-30 2M48 -24l30 -6M48 -18l30 2"/></g>
+<ellipse cx="-22" cy="92" rx="17" ry="10" fill="{fur}"/><ellipse cx="22" cy="92" rx="17" ry="10" fill="{fur}"/>
+<circle cx="-46" cy="76" r="14" fill="#E03A5A"/><circle cx="-56" cy="60" r="2.4" fill="#FFD1E8"/><circle cx="-44" cy="57" r="2.4" fill="#A5F3FC"/><circle cx="-31" cy="64" r="2.4" fill="#FFE066"/>
+<g transform="translate(40 -96)"><path d="M0 0L-18 -10L-18 10Z M0 0L18 -10L18 10Z" fill="#FF4FA3" stroke="#C2185B" stroke-width="1.5"/><circle r="4.5" fill="#FF9DCB"/></g>
+{zzz}
+</g>"""
+
+recent = sum(days[-7:])
+sleeping = os.environ.get("CAT_STATE", "auto") == "sleep" or (os.environ.get("CAT_STATE", "auto") == "auto" and recent == 0)
+OUT = os.environ.get("OUT", "assets/atelier.svg")
+
+
 rnd = random.Random(total * 31 + len(weeks))
 o = []
 a = o.append
-a('<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" '
-  'aria-label="Ateliê de moda em um PC gamer: contribuições do GitHub viram rolos de tecido">')
-a('''<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0b2e"/><stop offset="1" stop-color="#3b0a45"/></linearGradient>
+W, H = 1000, 480
+a(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Ateliê de moda gamer com gatinha costureira">')
+a("""<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c0a33"/><stop offset="1" stop-color="#3d0f4a"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1034"/><stop offset="1" stop-color="#5b2a86"/></linearGradient>
 <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB6D9"/><stop offset="1" stop-color="#FF2E93"/></linearGradient>
 <linearGradient id="fab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="#7B2CBF"/></linearGradient>
+<linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a3a86"/><stop offset="1" stop-color="#3b1f55"/></linearGradient>
 <filter id="glow" x="-30%%" y="-30%%" width="160%%" height="160%%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <style>
 text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
@@ -49,66 +87,100 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 @keyframes tw{0%%,100%%{opacity:.15}50%%{opacity:1}}
 .pl{animation:pl 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
 @keyframes pl{0%%,100%%{transform:scaleY(1)}50%%{transform:scaleY(.93)}}
-.spin{animation:sp 3s linear infinite;transform-box:fill-box;transform-origin:center}
-@keyframes sp{to{transform:rotate(360deg)}}
 .key{animation:ky 4s ease-in-out infinite}
 @keyframes ky{0%%,100%%{fill:#ff4fa3}33%%{fill:#a855f7}66%%{fill:#22d3ee}}
-.thr{stroke-dasharray:6 8;animation:th 8s linear infinite}
-@keyframes th{to{stroke-dashoffset:-140}}
-</style></defs>''' % color)
-a('<rect width="1000" height="430" rx="24" fill="url(#bg)"/>')
-# estrelas / brilhos gerativos
-for i in range(46):
-    x, y, r = rnd.randint(15, 985), rnd.randint(15, 300), rnd.choice([1.2, 1.8, 2.6])
-    if (240 < x < 760 and y > 40) or (230 < x < 770 and y < 50): continue
-    a(f'<path class="tw" style="animation-delay:{rnd.random()*3:.1f}s" fill="#FFD1E8" '
-      f'd="M{x} {y-r*3}L{x+r} {y-r}L{x+r*3} {y}L{x+r} {y+r}L{x} {y+r*3}L{x-r} {y+r}L{x-r*3} {y}L{x-r} {y-r}Z"/>')
-# linha de costura gerativa
-pts = [(0, 392)]
-for i in range(1, 11):
-    pts.append((i * 100, 392 + rnd.randint(-14, 14)))
-d = f"M{pts[0][0]} {pts[0][1]}" + "".join(f"L{x} {y}" for x, y in pts[1:])
-a(f'<path class="thr" d="{d}" fill="none" stroke="#FF9DCB" stroke-width="2" stroke-linecap="round" opacity=".7"/>')
-a('<text x="500" y="34" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="4" fill="#FFB6D9">'
-  'ATELIÊ · MELISSA LOPES</text>')
-# manequim
-a(f'''<g>
-<ellipse cx="125" cy="388" rx="48" ry="8" fill="#12081a"/>
-<rect x="121" y="300" width="8" height="86" fill="#c9b6d9"/>
-<circle cx="125" cy="136" r="7" fill="#c9b6d9"/>
-<path d="M108 146Q125 134 142 146L168 170Q176 206 156 236Q146 268 154 302L96 302Q104 268 94 236Q74 206 82 170Z" fill="url(#fab)" stroke="#FFD1E8" stroke-width="1.5"/>
-<path d="M88 214Q125 238 162 214" fill="none" stroke="#FFD1E8" stroke-width="3" stroke-dasharray="2 5"/>
-<text x="125" y="418" text-anchor="middle" font-size="12" fill="#FFB6D9">{level}</text>
-</g>''')
+.neon{animation:ne 5s infinite}
+@keyframes ne{0%%,18%%,22%%,60%%,64%%,100%%{opacity:1}20%%,62%%{opacity:.35}}
+</style></defs>""" % color)
+a(f'<rect width="{W}" height="{H}" rx="24" fill="url(#wall)"/>')
+# papel de parede: losangos suaves
+a('<g stroke="#FF69B4" stroke-opacity=".07" fill="none">' + "".join(f'<path d="M{x} 0L{x+60} 60L{x} 120L{x-60} 60Z" transform="translate(0 {y})"/>' for x in range(0, 1100, 120) for y in range(0, 420, 120)) + '</g>')
+# janela com céu noturno
+a('<rect x="46" y="56" width="168" height="170" rx="10" fill="#2a1245" stroke="#c9a6e8" stroke-width="4"/><rect x="54" y="64" width="152" height="154" rx="6" fill="url(#sky)"/>')
+a('<circle cx="170" cy="100" r="17" fill="#FFF3C4"/><circle cx="178" cy="95" r="15" fill="#0b1034"/>')
+for i in range(16):
+    x, y = rnd.randint(62, 198), rnd.randint(70, 150)
+    a(f'<circle class="tw" style="animation-delay:{rnd.random()*3:.1f}s" cx="{x}" cy="{y}" r="1.6" fill="#fff"/>')
+a('<path d="M54 218L54 196L68 196L68 176L84 176L84 192L98 192L98 168L112 168L112 190L128 190L128 180L142 180L142 196L156 196L156 172L170 172L170 194L206 194L206 218Z" fill="#1a0b3a"/>')
+a('<path d="M130 64V218M54 141H206" stroke="#c9a6e8" stroke-width="3"/>')
+# letreiro neon
+a('<g class="neon" filter="url(#glow)"><text x="500" y="92" text-anchor="middle" font-size="46" font-style="italic" font-weight="600" fill="none" stroke="#FF4FA3" stroke-width="2.4" letter-spacing="6">ateliê</text></g>')
+a('<text x="500" y="112" text-anchor="middle" font-size="12" letter-spacing="6" fill="#FFB6D9">MELISSA LOPES</text>')
+# cabideiro com vestidos
+a('<path d="M58 452V262M206 452V262M52 262H212" stroke="#d9c2ee" stroke-width="5" stroke-linecap="round"/>')
+pal = ["#FF69B4", "#C084FC", "#22D3EE", "#FF9DCB", "#A855F7", "#FF4FA3"]
+for k in range(6):
+    x = 76 + k * 24
+    h = 62 + (k * 17) % 38
+    a(f'<path d="M{x} 256V262" stroke="#d9c2ee" stroke-width="2"/><path d="M{x-5} 266L{x+5} 266L{x+12} {266+h}L{x-12} {266+h}Z" fill="{pal[k]}" opacity=".92"/>')
+# chão e tapete
+a('<rect x="0" y="452" width="1000" height="28" fill="#1a0b2e"/><ellipse cx="500" cy="462" rx="340" ry="12" fill="#FF69B4" opacity=".22"/>')
+# mesa
+a('<rect x="262" y="344" width="12" height="108" fill="#3b1f55"/><rect x="856" y="344" width="12" height="108" fill="#3b1f55"/>')
+a('<rect x="240" y="330" width="650" height="16" rx="6" fill="url(#desk)"/><rect x="240" y="330" width="650" height="4" rx="2" fill="#a56bd1" opacity=".7"/>')
 # monitor
-a('<rect class="rgb" x="250" y="52" width="500" height="260" rx="18" fill="#12081a" stroke="#ff4fa3" stroke-width="4" filter="url(#glow)"/>')
-a('<rect x="266" y="68" width="468" height="228" rx="8" fill="#1b0b2a"/>')
-a('<rect x="266" y="68" width="468" height="26" rx="8" fill="#FF69B4"/>')
-a('<text x="278" y="86" font-size="13" font-weight="700" fill="#1b0b2a" class="mono">ATELIE.EXE · COLEÇÃO %d</text>' % date.today().year)
-a(f'<text x="722" y="86" text-anchor="end" font-size="13" font-weight="700" fill="#1b0b2a" class="mono">FIOS: {total}</text>')
+a('<rect class="rgb" x="330" y="124" width="340" height="168" rx="14" fill="#12081a" stroke="#ff4fa3" stroke-width="4" filter="url(#glow)"/>')
+a('<rect x="342" y="136" width="316" height="144" rx="6" fill="#1b0b2a"/><rect x="342" y="136" width="316" height="22" rx="6" fill="#FF69B4"/>')
+a('<text x="352" y="152" font-size="11" font-weight="700" fill="#1b0b2a" class="mono">ATELIE.EXE · COLEÇÃO %d</text>' % date.today().year)
+a(f'<text x="648" y="152" text-anchor="end" font-size="11" font-weight="700" fill="#1b0b2a" class="mono">FIOS: {total}</text>')
 mx = max(max(weeks), 1)
-step = 436 / max(len(weeks), 1)
+step = 296 / max(len(weeks), 1)
 for i, v in enumerate(weeks):
-    h = max(4, int((v / mx) ** 0.5 * 130))
-    x = 282 + i * step
-    a(f'<g><rect class="pl" style="animation-delay:{(i%9)*0.25:.2f}s" x="{x:.1f}" y="{270-h}" width="{step*0.76:.1f}" height="{h}" rx="2" fill="url(#bar)"/>'
-      f'<circle cx="{x+step*0.38:.1f}" cy="{270-h-3}" r="2.2" fill="#FFF0F7"/></g>')
-a(f'<text x="282" y="118" font-size="12" fill="#FFB6D9" class="mono">&gt; rolos de tecido por semana</text>')
-a(f'<text x="282" y="288" font-size="12" fill="#FFD1E8" class="mono">sequência: {streak} dia(s) · nível: {level}</text>')
-a('<rect x="482" y="312" width="36" height="30" fill="#2a1540"/><rect x="420" y="340" width="160" height="10" rx="5" fill="#2a1540"/>')
-# teclado RGB
-a('<rect x="290" y="358" width="420" height="30" rx="7" fill="#12081a" stroke="#4a2a66"/>')
+    h = max(4, int((v / mx) ** 0.5 * 80))
+    x = 352 + i * step
+    a(f'<g><rect class="pl" style="animation-delay:{(i%9)*0.25:.2f}s" x="{x:.1f}" y="{262-h}" width="{step*0.76:.1f}" height="{h}" rx="2" fill="url(#bar)"/><circle cx="{x+step*0.38:.1f}" cy="{262-h-3}" r="1.8" fill="#FFF0F7"/></g>')
+a('<text x="352" y="176" font-size="10" fill="#FFB6D9" class="mono">&gt; rolos de tecido por semana</text>')
+a(f'<text x="352" y="274" font-size="10" fill="#FFD1E8" class="mono">sequência: {streak} dia(s) · {level}</text>')
+a('<rect x="490" y="292" width="20" height="30" fill="#2a1540"/><rect x="450" y="320" width="100" height="10" rx="5" fill="#2a1540"/>')
+# teclado
+a('<rect x="380" y="335" width="240" height="9" rx="3" fill="#12081a" stroke="#4a3d66"/>')
+for i in range(20):
+    a(f'<rect class="key" style="animation-delay:{i*0.18:.2f}s" x="{384+i*11.6:.1f}" y="337.5" width="8" height="4" rx="1.5"/>')
+# máquina de costura
+a("""<g><rect x="700" y="308" width="96" height="22" rx="6" fill="#FF8CC6"/>
+<path d="M708 308V268Q708 250 730 250H780V300H770V268H738Q726 268 726 280V308Z" fill="#FF69B4"/>
+<circle cx="748" cy="238" r="7" fill="#E9D5FF"/><rect x="741" y="244" width="14" height="6" fill="#B58BE0"/>
+<circle cx="722" cy="318" r="4" fill="#fff" opacity=".8"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 9;0 0" dur="0.5s" repeatCount="indefinite"/><rect x="774" y="296" width="2.4" height="16" fill="#e8e8f0"/></g>
+<path d="M748 238Q790 200 780 300" fill="none" stroke="#FF4FA3" stroke-width="1.6"/></g>""")
+# torre sob a mesa
+a('<rect class="rgb" x="700" y="356" width="76" height="96" rx="8" fill="#12081a" stroke="#ff4fa3" stroke-width="3"/>')
+for cy in (384, 424):
+    a(f'<circle cx="738" cy="{cy}" r="16" fill="#1b0b2a" stroke="#4a2a66"/><g><animateTransform attributeName="transform" type="rotate" from="0 738 {cy}" to="360 738 {cy}" dur="3s" repeatCount="indefinite"/>' +
+      "".join(f'<path d="M738 {cy}Q{738+6} {cy-14} 738 {cy-15}Q{738-6} {cy-10} 738 {cy}Z" fill="#FF69B4" opacity=".85" transform="rotate({k*60} 738 {cy})"/>' for k in range(6)) + '</g>')
+# manequim
+a("""<g transform="translate(932 140) scale(.8)"><ellipse cx="0" cy="388" rx="48" ry="8" fill="#12081a"/>
+<rect x="-4" y="300" width="8" height="86" fill="#c9b6d9"/><circle cx="0" cy="136" r="7" fill="#c9b6d9"/>
+<path d="M-17 146Q0 134 17 146L43 170Q51 206 31 236Q21 268 29 302L-29 302Q-21 268 -31 236Q-51 206 -43 170Z" fill="url(#fab)" stroke="#FFD1E8" stroke-width="1.5"/>
+<path d="M-37 214Q0 238 37 214" fill="none" stroke="#FFD1E8" stroke-width="3" stroke-dasharray="2 5"/></g>""")
+# gatinha sobre a mesa (sem colar)
+a(cat(262, 266, 0.62, sleeping))
+# brilhos
 for i in range(26):
-    a(f'<rect class="key" style="animation-delay:{i*0.15:.2f}s" x="{300+i*15.5:.1f}" y="365" width="11" height="7" rx="2"/>')
-    a(f'<rect class="key" style="animation-delay:{i*0.15+0.5:.2f}s" x="{300+i*15.5:.1f}" y="376" width="11" height="7" rx="2"/>')
-# torre com ventoinhas
-a('<rect class="rgb" x="810" y="110" width="110" height="250" rx="12" fill="#12081a" stroke="#ff4fa3" stroke-width="3" filter="url(#glow)"/>')
-for cy in (170, 250):
-    a(f'<circle cx="865" cy="{cy}" r="34" fill="#1b0b2a" stroke="#4a2a66"/>')
-    a(f'<g><animateTransform attributeName="transform" type="rotate" from="0 865 {cy}" to="360 865 {cy}" dur="3s" repeatCount="indefinite"/>' +
-      "".join(f'<path d="M865 {cy}Q{865+12} {cy-30} {865} {cy-32}Q{865-12} {cy-22} 865 {cy}Z" fill="#FF69B4" opacity=".85" transform="rotate({k*60} 865 {cy})"/>' for k in range(6)) + '</g>')
-a('<circle cx="865" cy="322" r="6" fill="#FF69B4"/><rect x="830" y="338" width="70" height="4" rx="2" class="key"/>')
+    x, y = rnd.randint(250, 990), rnd.randint(14, 110)
+    if 240 < x < 760 and 40 < y < 125:
+        continue
+    r = rnd.choice([1.2, 1.8, 2.4])
+    a(f'<path class="tw" style="animation-delay:{rnd.random()*3:.1f}s" fill="#FFD1E8" d="M{x} {y-r*3}L{x+r} {y-r}L{x+r*3} {y}L{x+r} {y+r}L{x} {y+r*3}L{x-r} {y+r}L{x-r*3} {y}L{x-r} {y-r}Z"/>')
 a('</svg>')
-os.makedirs("assets", exist_ok=True)
-open("assets/atelier.svg", "w", encoding="utf-8", newline="\n").write("\n".join(o))
-print("atelier.svg:", total, "contribuições, streak", streak, level)
+# ---- paleta rosa (aprovada): troca as cores-base do desenho ----
+PINK = {
+ '#1c0a33':'#FFE9F3','#3d0f4a':'#FFC4DE','stroke-opacity=".07"':'stroke-opacity=".22"',
+ '#0b1034':'#BDE7FF','#5b2a86':'#FFE3F1','#2a1245':'#FFFFFF','#c9a6e8':'#FF8CC6','#1a0b3a':'#F6A6C8','#FFF3C4':'#FFE08A',
+ '#FFB6D9':'#D81B7A',
+ '#d9c2ee':'#D86BA0','#C084FC':'#FFFFFF','#22D3EE':'#FFD166','#A855F7':'#E91E8C',
+ '#1a0b2e':'#F59CC4','#6a3a86':'#FFF7FB','#3b1f55':'#E79BC0','#a56bd1':'#FFFFFF',
+ '#12081a':'#1d1219','#1b0b2a':'#2a1824','#2a1540':'#4a3340','#4a2a66':'#6a4a5a','#4a3d66':'#6a4a5a',
+ '#a855f7;':'#FF9DCB;','#22d3ee':'#FFFFFF',
+ '#7B2CBF':'#FF8CC6','#c9b6d9':'#EBCBDC',
+ '#FFD1E8':'#FFFFFF',
+}
+svg = "\n".join(o)
+for k, v in PINK.items():
+    svg = svg.replace(k, v)
+svg = svg.replace("#a855f7", "#FF9DCB")
+svg = svg.replace("</defs>", '<filter id="ds" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#C2185B" flood-opacity=".35"/></filter></defs>', 1)
+svg = svg.replace('<g transform="translate(262,266) scale(0.62)">', '<g filter="url(#ds)" transform="translate(262,266) scale(0.62)">')
+os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
+open(OUT, "w", encoding="utf-8", newline="\n").write(svg)
+print("atelier:", total, "contribuições, streak", streak, level, "| gata dormindo" if sleeping else "| gata acordada")
