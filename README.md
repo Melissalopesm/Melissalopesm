@@ -1,7 +1,154 @@
+<!-- ✨ README de perfil da Melissa Lopes — cole em Melissalopesm/Melissalopesm/README.md -->
 
-<h1 align="center">Hello, I'm Melissa Lopes 👩‍💻👩‍🎨</h1>
-<!-- <h3 align="center">Resumo</h3> -->
+<div align="center">
 
-<!-- ![Snake animation](https://github.com/melissalopesm/melissalopesm/blob/output/github-contribution-grid-snake.svg)-->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=12,14,18,24&text=Melissa%20Lopes&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=web%20developer%20%26%20creative%20coder&descSize=22&descAlignY=58&animation=fadeIn" alt="Banner Melissa Lopes" width="100%"/>
 
+<a href="https://github.com/Melissalopesm">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF1493&center=true&vCenter=true&width=640&lines=Olá%2C+mundo!+%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB%F0%9F%92%97;Eu+transformo+código+em+arte+generativa+%F0%9F%8E%A8;Front-end+com+caimento+perfeito+%F0%9F%91%97;Código+limpo%2C+look+impecável+%E2%9C%A8" alt="Typing SVG" />
+</a>
 
+<br/>
+
+![Localização](https://img.shields.io/badge/📍_São_Paulo-FF69B4?style=for-the-badge&labelColor=1a0f17)
+![Empresa](https://img.shields.io/badge/💼_Lissa.labs-FF1493?style=for-the-badge&labelColor=1a0f17)
+![Disponível](https://img.shields.io/badge/💌_Aberta_a_oportunidades-FFB6D9?style=for-the-badge&labelColor=1a0f17&logoColor=white)
+
+<a href="https://www.linkedin.com/in/melissalopesm/"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://twitter.com/melissalopesm"><img src="https://img.shields.io/badge/Twitter-FF1493?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/></a>
+<a href="https://melissalopesm.github.io"><img src="https://img.shields.io/badge/Portfólio-FFB6D9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"/></a>
+
+</div>
+
+---
+
+## 👩‍💻 `whoami`
+
+```js
+const melissa = {
+  nome: "Melissa Lopes",
+  base: "São Paulo, Brasil 🇧🇷",
+  papel: ["Web Developer", "Creative Coder"],
+  empresa: "@Lissa.labs",
+  cor_favorita: "#FF69B4",
+  superpoder: "Transformar café, matemática e estética em interfaces ☕➕📐✨",
+  estudando: ["Arte generativa", "Programação criativa", "Ciência da Computação", "Machine Learning"],
+  status: "Compilando... e arrasando em produção 💅"
+};
+```
+
+> 💬 *"Um bom código é como uma boa peça-chave do guarda-roupa: funcional, atemporal e combina com tudo."*
+
+---
+
+## 🎨 Onde tecnologia encontra criatividade
+
+Gosto de projetos em que **código vira visual**: sketches interativos, física na web, visualização de dados e experimentos generativos. Meu cantinho de estudos tem muito de **p5.js**, **Processing** e **Matter.js**, além do dia a dia construindo para a web.
+
+<div align="center">
+
+<!-- 💡 DICA: troque pelo seu GIF favorito (um sketch seu em p5.js fica perfeito!)
+     Grave a tela, converta em .gif e suba para o repositório:
+     <img src="assets/meu-sketch.gif" width="420" alt="Meu sketch em p5.js"/> -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=600&color=FF69B4&center=true&vCenter=true&width=520&lines=function+setup()+%7B+createCanvas(400%2C+400)%3B+%7D;function+draw()+%7B+fill('hotpink')%3B+circle(mouseX%2C+mouseY%2C+40)%3B+%7D;//+e+assim+nasce+a+arte+%F0%9F%92%97" alt="p5.js" />
+
+</div>
+
+---
+
+## 🛠️ Stack & ferramentas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,p5js,processing,ruby,rails,python,git,github,vscode,figma&perline=6" alt="Skills"/>
+
+</div>
+
+| 💻 Front-end | 🎨 Creative Coding | ⚙️ Back-end & Outros |
+| :--- | :--- | :--- |
+| HTML5, CSS3, JavaScript | p5.js, Processing | Ruby on Rails |
+| Layouts responsivos | Matter.js (física 2D) | Python |
+| Acessibilidade & UI | Arte generativa | Git & GitHub |
+
+---
+
+## 📊 Meus números
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Melissalopesm&show_icons=true&hide_border=false&title_color=FF69B4&icon_color=FF1493&text_color=FFD1E8&bg_color=1A0F17&border_color=FF69B4&count_private=true&locale=pt-br" alt="Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Melissalopesm&layout=compact&hide_border=false&title_color=FF69B4&text_color=FFD1E8&bg_color=1A0F17&border_color=FF69B4&locale=pt-br" alt="Top languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Melissalopesm&theme=dark&background=1A0F17&ring=FF1493&fire=FF69B4&currStreakLabel=FF69B4&currStreakNum=FFD1E8&sideNums=FFD1E8&sideLabels=FF69B4&dates=FFB6D9&border=FF69B4&hide_border=false" alt="Streak"/>
+
+</div>
+
+---
+
+## 📂 Projetos & estudos em destaque
+
+| Projeto | Sobre |
+| :--- | :--- |
+| 🎨 [**Estudos-criativos**](https://github.com/Melissalopesm/Estudos-criativos) | Curso *Programação Criativa* (Alexandre Villares & Monica Rizzolli) |
+| 🖼️ [**Integrated-Digital-Media-NYU-EDX**](https://github.com/Melissalopesm/Integrated-Digital-Media-NYU-EDX) | Meus estudos de código criativo |
+| ✏️ [**Processing**](https://github.com/Melissalopesm/Processing) | Experimentos e estudos em Processing |
+| 🌈 [**Rainbow-Poem**](https://github.com/Melissalopesm/Rainbow-Poem) | Poesia + código em cores |
+| 🚂 [**Rails-Task-Manager**](https://github.com/Melissalopesm/Rails-Task-Manager) | Gerenciador de tarefas em Rails (bootcamp) |
+| 📚 [**Origamid**](https://github.com/Melissalopesm/Origamid) | Estudos de front-end na plataforma Origamid |
+| 🎓 [**ciencia-da-computacao**](https://github.com/Melissalopesm/ciencia-da-computacao) | Caminho autodidata em Ciência da Computação |
+
+---
+
+## 😹 Tech & Moda: o humor oficial do perfil
+
+<details>
+<summary><b>👗 Clique para abrir o provador de piadas</b></summary>
+
+<br/>
+
+- 👠 **Salto alto e `git push --force`** têm muito em comum: parecem uma ótima ideia até você precisar correr.
+- 🧥 Meu código é como um *blazer oversized*: parece que sobrou espaço, mas é **intencional**.
+- 💅 Front-end sem CSS é tipo look sem acessório: funciona, mas ninguém lembra de você.
+- 🛍️ `npm install` é o meu *shopping*: entro para comprar uma dependência e saio com 1.482.
+- 👜 Bug em produção é como bolsa nova na chuva: ninguém queria, todo mundo viu.
+- 🧵 **Merge conflict** é duas pessoas chegando de vestido igual na festa: alguém precisa trocar.
+- 👟 *"Funciona na minha máquina"* é o *"serviu no provador"* do desenvolvimento.
+- 🕶️ Dark mode: o único *total black* que **nunca** sai de moda.
+- 💄 Refatorar é *skincare*: ninguém vê o resultado de imediato, mas o futuro agradece.
+- 🌸 `console.log("aqui")` é o meu *acessório coringa*: vai bem em qualquer debug.
+- 🧶 Fast fashion e *copy/paste do Stack Overflow* compartilham o mesmo destino: ótimo hoje, rasgado amanhã.
+- 👑 Não é *over-engineering*, é **alta costura**: feito sob medida, demorou, mas ficou lindo.
+
+</details>
+
+---
+
+## 🌱 Agora
+
+- 🔭 Explorando arte generativa e interação com **p5.js**
+- 📖 Aprofundando em Ciência da Computação e Machine Learning
+- 🧪 Experimentando ideias no **Lissa.labs**
+- 💬 Pergunte-me sobre: *creative coding, front-end e como combinar bolsa com terminal*
+
+---
+
+<div align="center">
+
+### 💌 Vamos conversar?
+
+Tem um projeto, uma ideia ou só quer trocar referências de código e estilo? Me chama!
+
+<a href="https://www.linkedin.com/in/melissalopesm/"><img src="https://img.shields.io/badge/Falar_comigo_no_LinkedIn-FF1493?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Melissalopesm&label=Visitas&color=ff69b4&style=for-the-badge" alt="Contador de visitas"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,14,18,24&section=footer" alt="Footer" width="100%"/>
+
+*Feito com 💗, café e muito `#FF69B4`.*
+
+</div>
