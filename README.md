@@ -105,6 +105,16 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 
 ---
 
+## 🎓 Certificações & formações
+
+| 🏅 Certificação | 🏫 Instituição | 📅 Ano | 📂 Estudos |
+| :--- | :--- | :---: | :---: |
+| Bootcamp Full Stack Web Development (Ruby on Rails) | Le Wagon | 2020 | [Rails-Task-Manager](https://github.com/Melissalopesm/Rails-Task-Manager) |
+| Desenvolvimento Front-end | Origamid | — | [Origamid](https://github.com/Melissalopesm/Origamid) |
+| Graduação em Ciência da Computação | _Em início_ 🌱 | 2026 | [ciencia-da-computacao](https://github.com/Melissalopesm/ciencia-da-computacao) |
+
+---
+
 ## 😹 Tech & Moda: o humor oficial do perfil
 
 <details>
