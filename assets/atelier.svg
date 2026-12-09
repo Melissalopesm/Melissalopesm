@@ -21,23 +21,30 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 @keyframes th{to{stroke-dashoffset:-140}}
 </style></defs>
 <rect width="1000" height="430" rx="24" fill="url(#bg)"/>
-<path class="tw" style="animation-delay:1.8s" fill="#FFD1E8" d="M800 275.2L802.6 280.4L807.8 283L802.6 285.6L800 290.8L797.4 285.6L792.2 283L797.4 280.4Z"/>
-<path class="tw" style="animation-delay:1.1s" fill="#FFD1E8" d="M926 142.6L927.8 146.2L931.4 148L927.8 149.8L926 153.4L924.2 149.8L920.6 148L924.2 146.2Z"/>
-<path class="tw" style="animation-delay:2.8s" fill="#FFD1E8" d="M54 125.6L55.8 129.2L59.4 131L55.8 132.8L54 136.4L52.2 132.8L48.6 131L52.2 129.2Z"/>
-<path class="tw" style="animation-delay:1.5s" fill="#FFD1E8" d="M173 268.2L175.6 273.4L180.8 276L175.6 278.6L173 283.8L170.4 278.6L165.2 276L170.4 273.4Z"/>
-<path class="tw" style="animation-delay:2.0s" fill="#FFD1E8" d="M207 183.6L208.8 187.2L212.4 189L208.8 190.8L207 194.4L205.2 190.8L201.6 189L205.2 187.2Z"/>
-<path class="tw" style="animation-delay:3.0s" fill="#FFD1E8" d="M73 195.4L74.2 197.8L76.6 199L74.2 200.2L73 202.6L71.8 200.2L69.4 199L71.8 197.8Z"/>
-<path class="tw" style="animation-delay:1.1s" fill="#FFD1E8" d="M950 58.4L951.2 60.8L953.6 62L951.2 63.2L950 65.6L948.8 63.2L946.4 62L948.8 60.8Z"/>
-<path class="tw" style="animation-delay:2.8s" fill="#FFD1E8" d="M818 38.6L819.8 42.2L823.4 44L819.8 45.8L818 49.4L816.2 45.8L812.6 44L816.2 42.2Z"/>
-<path class="tw" style="animation-delay:2.6s" fill="#FFD1E8" d="M103 38.4L104.2 40.8L106.6 42L104.2 43.2L103 45.6L101.8 43.2L99.4 42L101.8 40.8Z"/>
-<path class="tw" style="animation-delay:1.3s" fill="#FFD1E8" d="M44 102.6L45.8 106.2L49.4 108L45.8 109.8L44 113.4L42.2 109.8L38.6 108L42.2 106.2Z"/>
-<path class="tw" style="animation-delay:0.1s" fill="#FFD1E8" d="M887 84.2L889.6 89.4L894.8 92L889.6 94.6L887 99.8L884.4 94.6L879.2 92L884.4 89.4Z"/>
-<path class="tw" style="animation-delay:1.7s" fill="#FFD1E8" d="M99 9.6L100.8 13.2L104.4 15L100.8 16.8L99 20.4L97.2 16.8L93.6 15L97.2 13.2Z"/>
-<path class="tw" style="animation-delay:0.8s" fill="#FFD1E8" d="M48 195.4L49.2 197.8L51.6 199L49.2 200.2L48 202.6L46.8 200.2L44.4 199L46.8 197.8Z"/>
-<path class="tw" style="animation-delay:2.6s" fill="#FFD1E8" d="M129 94.6L130.8 98.2L134.4 100L130.8 101.8L129 105.4L127.2 101.8L123.6 100L127.2 98.2Z"/>
-<path class="tw" style="animation-delay:1.8s" fill="#FFD1E8" d="M851 224.4L852.2 226.8L854.6 228L852.2 229.2L851 231.6L849.8 229.2L847.4 228L849.8 226.8Z"/>
-<path class="tw" style="animation-delay:2.4s" fill="#FFD1E8" d="M892 81.2L894.6 86.4L899.8 89L894.6 91.6L892 96.8L889.4 91.6L884.2 89L889.4 86.4Z"/>
-<path class="thr" d="M0 392L100 389L200 404L300 397L400 396L500 401L600 383L700 384L800 383L900 380L1000 397" fill="none" stroke="#FF9DCB" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+<path class="tw" style="animation-delay:1.4s" fill="#FFD1E8" d="M939 10.6L940.8 14.2L944.4 16L940.8 17.8L939 21.4L937.2 17.8L933.6 16L937.2 14.2Z"/>
+<path class="tw" style="animation-delay:0.7s" fill="#FFD1E8" d="M155 38.4L156.2 40.8L158.6 42L156.2 43.2L155 45.6L153.8 43.2L151.4 42L153.8 40.8Z"/>
+<path class="tw" style="animation-delay:0.7s" fill="#FFD1E8" d="M80 18.4L81.2 20.8L83.6 22L81.2 23.2L80 25.6L78.8 23.2L76.4 22L78.8 20.8Z"/>
+<path class="tw" style="animation-delay:0.1s" fill="#FFD1E8" d="M221 241.2L223.6 246.4L228.8 249L223.6 251.6L221 256.8L218.4 251.6L213.2 249L218.4 246.4Z"/>
+<path class="tw" style="animation-delay:1.9s" fill="#FFD1E8" d="M159 123.2L161.6 128.4L166.8 131L161.6 133.6L159 138.8L156.4 133.6L151.2 131L156.4 128.4Z"/>
+<path class="tw" style="animation-delay:1.1s" fill="#FFD1E8" d="M146 37.6L147.8 41.2L151.4 43L147.8 44.8L146 48.4L144.2 44.8L140.6 43L144.2 41.2Z"/>
+<path class="tw" style="animation-delay:0.5s" fill="#FFD1E8" d="M953 49.4L954.2 51.8L956.6 53L954.2 54.2L953 56.6L951.8 54.2L949.4 53L951.8 51.8Z"/>
+<path class="tw" style="animation-delay:2.5s" fill="#FFD1E8" d="M95 219.6L96.8 223.2L100.4 225L96.8 226.8L95 230.4L93.2 226.8L89.6 225L93.2 223.2Z"/>
+<path class="tw" style="animation-delay:1.9s" fill="#FFD1E8" d="M48 165.6L49.8 169.2L53.4 171L49.8 172.8L48 176.4L46.2 172.8L42.6 171L46.2 169.2Z"/>
+<path class="tw" style="animation-delay:2.1s" fill="#FFD1E8" d="M798 10.6L799.8 14.2L803.4 16L799.8 17.8L798 21.4L796.2 17.8L792.6 16L796.2 14.2Z"/>
+<path class="tw" style="animation-delay:0.7s" fill="#FFD1E8" d="M91 176.6L92.8 180.2L96.4 182L92.8 183.8L91 187.4L89.2 183.8L85.6 182L89.2 180.2Z"/>
+<path class="tw" style="animation-delay:1.2s" fill="#FFD1E8" d="M918 178.4L919.2 180.8L921.6 182L919.2 183.2L918 185.6L916.8 183.2L914.4 182L916.8 180.8Z"/>
+<path class="tw" style="animation-delay:2.5s" fill="#FFD1E8" d="M154 116.4L155.2 118.8L157.6 120L155.2 121.2L154 123.6L152.8 121.2L150.4 120L152.8 118.8Z"/>
+<path class="tw" style="animation-delay:2.7s" fill="#FFD1E8" d="M840 235.2L842.6 240.4L847.8 243L842.6 245.6L840 250.8L837.4 245.6L832.2 243L837.4 240.4Z"/>
+<path class="tw" style="animation-delay:2.4s" fill="#FFD1E8" d="M194 196.4L195.2 198.8L197.6 200L195.2 201.2L194 203.6L192.8 201.2L190.4 200L192.8 198.8Z"/>
+<path class="tw" style="animation-delay:2.4s" fill="#FFD1E8" d="M815 288.4L816.2 290.8L818.6 292L816.2 293.2L815 295.6L813.8 293.2L811.4 292L813.8 290.8Z"/>
+<path class="tw" style="animation-delay:1.4s" fill="#FFD1E8" d="M63 205.2L65.6 210.4L70.8 213L65.6 215.6L63 220.8L60.4 215.6L55.2 213L60.4 210.4Z"/>
+<path class="tw" style="animation-delay:2.1s" fill="#FFD1E8" d="M138 181.4L139.2 183.8L141.6 185L139.2 186.2L138 188.6L136.8 186.2L134.4 185L136.8 183.8Z"/>
+<path class="tw" style="animation-delay:2.4s" fill="#FFD1E8" d="M794 286.2L796.6 291.4L801.8 294L796.6 296.6L794 301.8L791.4 296.6L786.2 294L791.4 291.4Z"/>
+<path class="tw" style="animation-delay:0.8s" fill="#FFD1E8" d="M802 94.4L803.2 96.8L805.6 98L803.2 99.2L802 101.6L800.8 99.2L798.4 98L800.8 96.8Z"/>
+<path class="tw" style="animation-delay:0.4s" fill="#FFD1E8" d="M197 135.6L198.8 139.2L202.4 141L198.8 142.8L197 146.4L195.2 142.8L191.6 141L195.2 139.2Z"/>
+<path class="tw" style="animation-delay:1.0s" fill="#FFD1E8" d="M155 122.6L156.8 126.2L160.4 128L156.8 129.8L155 133.4L153.2 129.8L149.6 128L153.2 126.2Z"/>
+<path class="tw" style="animation-delay:1.8s" fill="#FFD1E8" d="M958 282.6L959.8 286.2L963.4 288L959.8 289.8L958 293.4L956.2 289.8L952.6 288L956.2 286.2Z"/>
+<path class="thr" d="M0 392L100 393L200 381L300 399L400 387L500 398L600 400L700 406L800 384L900 387L1000 394" fill="none" stroke="#FF9DCB" stroke-width="2" stroke-linecap="round" opacity=".7"/>
 <text x="500" y="34" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="4" fill="#FFB6D9">ATELIÊ · MELISSA LOPES</text>
 <g>
 <ellipse cx="125" cy="388" rx="48" ry="8" fill="#12081a"/>
@@ -51,7 +58,7 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 <rect x="266" y="68" width="468" height="228" rx="8" fill="#1b0b2a"/>
 <rect x="266" y="68" width="468" height="26" rx="8" fill="#FF69B4"/>
 <text x="278" y="86" font-size="13" font-weight="700" fill="#1b0b2a" class="mono">ATELIE.EXE · COLEÇÃO 2026</text>
-<text x="722" y="86" text-anchor="end" font-size="13" font-weight="700" fill="#1b0b2a" class="mono">FIOS: 10</text>
+<text x="722" y="86" text-anchor="end" font-size="13" font-weight="700" fill="#1b0b2a" class="mono">FIOS: 11</text>
 <g><rect class="pl" style="animation-delay:0.00s" x="282.0" y="266" width="6.4" height="4" rx="2" fill="url(#bar)"/><circle cx="285.2" cy="263" r="2.2" fill="#FFF0F7"/></g>
 <g><rect class="pl" style="animation-delay:0.25s" x="290.4" y="266" width="6.4" height="4" rx="2" fill="url(#bar)"/><circle cx="293.6" cy="263" r="2.2" fill="#FFF0F7"/></g>
 <g><rect class="pl" style="animation-delay:0.50s" x="298.8" y="266" width="6.4" height="4" rx="2" fill="url(#bar)"/><circle cx="302.0" cy="263" r="2.2" fill="#FFF0F7"/></g>
