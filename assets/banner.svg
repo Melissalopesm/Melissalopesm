@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Melissa Lopes - web developer e creative coder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF9DCB"/>
+      <stop offset="0.5" stop-color="#FF4FA3"/>
+      <stop offset="1" stop-color="#C2185B"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1000V190C900 235 800 150 650 185C500 220 380 150 250 190C150 220 70 195 0 175Z" fill="url(#g)"/>
+  <path d="M0 175C70 195 150 220 250 190C380 150 500 220 650 185C800 150 900 235 1000 190V205C900 250 800 165 650 200C500 235 380 165 250 205C150 235 70 210 0 190Z" fill="#FF69B4" opacity="0.35"/>
+  <text x="500" y="105" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#FFFFFF">Melissa Lopes</text>
+  <text x="500" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#FFF0F7">web developer &amp; creative coder</text>
+</svg>
