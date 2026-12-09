@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="Melissa Lopes - web developer e creative coder" width="100%"/>
+<img src="assets/banner.svg?v=2" alt="Melissa Lopes - web developer e creative coder" width="100%"/>
 
 <a href="https://github.com/Melissalopesm">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF1493&center=true&vCenter=true&width=640&lines=Ol%C3%A1%2C+mundo!+%F0%9F%92%97;Eu+transformo+c%C3%B3digo+em+arte+generativa;Front-end+com+caimento+perfeito;C%C3%B3digo+limpo%2C+look+impec%C3%A1vel" alt="Typing SVG" />
@@ -26,7 +26,7 @@
 
 <div align="center">
 
-<img src="assets/whoami.svg" alt="Quem sou eu: Melissa Lopes, web developer e creative coder em São Paulo, estudando Ciência da Computação" />
+<img src="assets/whoami.svg?v=2" alt="Quem sou eu: Melissa Lopes, web developer e creative coder em São Paulo, estudando Ciência da Computação" />
 
 </div>
 
@@ -56,7 +56,7 @@ Um ateliê de moda montado num PC gamer, com a minha gatinha costureira de masco
 
 <div align="center">
 
-<img src="assets/atelier.svg" alt="Ateliê de moda gamer com a gatinha costureira, movido pelas minhas contribuições do GitHub" width="100%"/>
+<img src="assets/atelier.svg?v=2" alt="Ateliê de moda gamer com a gatinha costureira, movido pelas minhas contribuições do GitHub" width="100%"/>
 
 </div>
 
@@ -84,7 +84,7 @@ Um ateliê de moda montado num PC gamer, com a minha gatinha costureira de masco
 
 <div align="center">
 
-<img src="assets/stats.svg" alt="Minhas estatísticas no GitHub" width="100%"/>
+<img src="assets/stats.svg?v=2" alt="Minhas estatísticas no GitHub" width="100%"/>
 
 <br/>
 
@@ -165,7 +165,7 @@ Tem um projeto, uma ideia ou só quer trocar referências de código e estilo? M
 
 <img src="https://komarev.com/ghpvc/?username=Melissalopesm&label=Visitas&color=ff69b4&labelColor=ffc2dd&style=for-the-badge" alt="Contador de visitas"/>
 
-<img src="assets/footer.svg" alt="" width="100%"/>
+<img src="assets/footer.svg?v=2" alt="" width="100%"/>
 
 *Feito com 💗, curiosidade e muito `#FF69B4`.*
 
