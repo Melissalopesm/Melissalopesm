@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=12,14,18,24&text=Melissa%20Lopes&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=web%20developer%20%26%20creative%20coder&descSize=22&descAlignY=58&animation=fadeIn" alt="Banner Melissa Lopes" width="100%"/>
 
 <a href="https://github.com/Melissalopesm">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF1493&center=true&vCenter=true&width=640&lines=Olá%2C+mundo!+%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB%F0%9F%92%97;Eu+transformo+código+em+arte+generativa+%F0%9F%8E%A8;Front-end+com+caimento+perfeito+%F0%9F%91%97;Código+limpo%2C+look+impecável+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF1493&center=true&vCenter=true&width=640&lines=Ol%C3%A1%2C+mundo!+%F0%9F%92%97;Eu+transformo+c%C3%B3digo+em+arte+generativa;Front-end+com+caimento+perfeito;C%C3%B3digo+limpo%2C+look+impec%C3%A1vel" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -77,8 +77,8 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Melissalopesm&show_icons=true&hide_border=false&title_color=FF69B4&icon_color=FF1493&text_color=FFD1E8&bg_color=1A0F17&border_color=FF69B4&count_private=true&locale=pt-br" alt="Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Melissalopesm&layout=compact&hide_border=false&title_color=FF69B4&text_color=FFD1E8&bg_color=1A0F17&border_color=FF69B4&locale=pt-br" alt="Top languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Melissalopesm&theme=radical" alt="Perfil"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Melissalopesm&theme=radical" alt="Estatísticas"/>
 
 <br/>
 
