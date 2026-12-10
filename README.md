@@ -47,9 +47,11 @@ Gosto de projetos em que **código vira visual**: sketches interativos, física 
 
 <div align="center">
 
-<!-- 💡 DICA: troque pelo seu GIF favorito (um sketch seu em p5.js fica perfeito!)
-     Grave a tela, converta em .gif e suba para o repositório:
-     <img src="assets/meu-sketch.gif" width="420" alt="Meu sketch em p5.js"/> -->
+<img src="assets/molecula_preta.gif" width="390" alt="Molécula de vidro rosa girando sobre fundo preto"/>
+<img src="assets/molecula_rosa.gif" width="390" alt="Molécula de vidro rosa girando sobre fundo rosa claro"/>
+
+<br/>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=600&color=FF69B4&center=true&vCenter=true&width=520&lines=function+setup()+%7B+createCanvas(400%2C+400)%3B+%7D;function+draw()+%7B+fill('hotpink')%3B+circle(mouseX%2C+mouseY%2C+40)%3B+%7D;//+e+assim+nasce+a+arte+%F0%9F%92%97" alt="p5.js" />
 
