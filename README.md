@@ -123,7 +123,7 @@ Um ateliê de moda montado num PC gamer, com a minha gatinha costureira de masco
 | 🏅 Certificação | 🏫 Instituição | 📅 Ano | 📂 Estudos |
 | :--- | :--- | :---: | :---: |
 | Bootcamp Full Stack Web Development (Ruby on Rails) | Le Wagon | 2020 | [Rails-Task-Manager](https://github.com/Melissalopesm/Rails-Task-Manager) |
-| Desenvolvimento Front-end | Origamid | 2021 | [Origamid](https://github.com/Melissalopesm/Origamid) |
+| Desenvolvimento Front-end | Origamid | 2022 | [Origamid](https://github.com/Melissalopesm/Origamid) |
 | Graduação em Ciência da Computação | _Em início_ 🌱 | 2026 | [ciencia-da-computacao](https://github.com/Melissalopesm/ciencia-da-computacao) |
 
 ---
