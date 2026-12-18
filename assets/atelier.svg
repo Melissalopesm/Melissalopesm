@@ -158,14 +158,14 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 <polygon points="-56,-62 -42,-122 -10,-84" fill="#FFE4F1"/><polygon points="56,-62 42,-122 10,-84" fill="#FFE4F1"/>
 <polygon points="-48,-70 -41,-105 -22,-82" fill="#FF9DCB"/><polygon points="48,-70 41,-105 22,-82" fill="#FF9DCB"/>
 <ellipse cx="0" cy="-38" rx="62" ry="52" fill="#FFE4F1"/>
-<ellipse cx="-24" cy="-38" rx="10" ry="12.5" fill="#3a1030"/><ellipse cx="24" cy="-38" rx="10" ry="12.5" fill="#3a1030"/><circle cx="-21" cy="-42" r="4" fill="#fff"/><circle cx="27" cy="-42" r="4" fill="#fff"/><circle cx="-27" cy="-33" r="2" fill="#fff"/><circle cx="21" cy="-33" r="2" fill="#fff"/>
+<path d="M-34 -36Q-24 -28 -14 -36M14 -36Q24 -28 34 -36" fill="none" stroke="#3a1030" stroke-width="3.5" stroke-linecap="round"/>
 <ellipse cx="-42" cy="-22" rx="9" ry="5.5" fill="#FF8CC6" opacity=".55"/><ellipse cx="42" cy="-22" rx="9" ry="5.5" fill="#FF8CC6" opacity=".55"/>
 <path d="M-5 -24h10l-5 6z" fill="#FF6FB1"/><path d="M0 -18Q-2 -10 -9 -12M0 -18Q2 -10 9 -12" fill="none" stroke="#3a1030" stroke-width="2" stroke-linecap="round"/>
 <g stroke="#3a1030" stroke-width="1.5" opacity=".6"><path d="M-48 -24l-30 -6M-48 -18l-30 2M48 -24l30 -6M48 -18l30 2"/></g>
 <ellipse cx="-22" cy="92" rx="17" ry="10" fill="#FFE4F1"/><ellipse cx="22" cy="92" rx="17" ry="10" fill="#FFE4F1"/>
 <circle cx="-46" cy="76" r="14" fill="#E03A5A"/><circle cx="-56" cy="60" r="2.4" fill="#FFFFFF"/><circle cx="-44" cy="57" r="2.4" fill="#A5F3FC"/><circle cx="-31" cy="64" r="2.4" fill="#FFE066"/>
 <g transform="translate(40 -96)"><path d="M0 0L-18 -10L-18 10Z M0 0L18 -10L18 10Z" fill="#FF4FA3" stroke="#C2185B" stroke-width="1.5"/><circle r="4.5" fill="#FF9DCB"/></g>
-
+<g fill="#FFFFFF" font-weight="700" font-family="Segoe UI,Arial"><text class="tw" x="52" y="-96" font-size="20">z</text><text class="tw" style="animation-delay:.8s" x="68" y="-118" font-size="26">Z</text><text class="tw" style="animation-delay:1.6s" x="88" y="-146" font-size="32">Z</text></g>
 </g>
 <path class="tw" style="animation-delay:2.4s" fill="#FFFFFF" d="M769 34.8L771.4 39.6L776.2 42L771.4 44.4L769 49.2L766.6 44.4L761.8 42L766.6 39.6Z"/>
 <path class="tw" style="animation-delay:1.9s" fill="#FFFFFF" d="M896 75.4L897.2 77.8L899.6 79L897.2 80.2L896 82.6L894.8 80.2L892.4 79L894.8 77.8Z"/>
