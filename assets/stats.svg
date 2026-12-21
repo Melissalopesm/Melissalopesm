@@ -4,7 +4,7 @@
 <rect x="2" y="2" width="996" height="266" rx="22" fill="url(#bg)" stroke="#FF8CC6" stroke-width="2"/>
 <rect x="28" y="26" width="221" height="104" rx="16" fill="#FFFFFF" stroke="#FFB3D6"/>
 <text x="48" y="62" font-size="24">✨</text>
-<text x="48" y="104" font-size="38" font-weight="700" fill="#C2185B">98</text>
+<text x="48" y="104" font-size="38" font-weight="700" fill="#C2185B">99</text>
 <text x="48" y="122" font-size="13" fill="#D81B7A">contribuições no ano</text>
 <rect x="269" y="26" width="221" height="104" rx="16" fill="#FFFFFF" stroke="#FFB3D6"/>
 <text x="289" y="62" font-size="24">📂</text>
@@ -20,9 +20,9 @@
 <text x="771" y="122" font-size="13" fill="#D81B7A">seguidores</text>
 <text x="30" y="166" font-size="15" font-weight="700" fill="#C2185B">Linguagens mais usadas</text>
 <clipPath id="c"><rect x="30" y="178" width="940" height="16" rx="8"/></clipPath><g clip-path="url(#c)">
-<rect x="30.0" y="178" width="309.9" height="16" fill="#FF4FA3"/>
-<rect x="339.9" y="178" width="301.2" height="16" fill="#FF8CC6"/>
-<rect x="641.1" y="178" width="243.1" height="16" fill="#FFB3D6"/>
+<rect x="30.0" y="178" width="309.6" height="16" fill="#FF4FA3"/>
+<rect x="339.6" y="178" width="301.4" height="16" fill="#FF8CC6"/>
+<rect x="640.9" y="178" width="243.2" height="16" fill="#FFB3D6"/>
 <rect x="884.1" y="178" width="53.5" height="16" fill="#E91E8C"/>
 <rect x="937.6" y="178" width="32.4" height="16" fill="#FFD1E8"/>
 </g>
