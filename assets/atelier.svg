@@ -116,7 +116,7 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 <g><rect class="pl" style="animation-delay:1.25s" x="636.6" y="258" width="4.3" height="4" rx="2" fill="url(#bar)"/><circle cx="638.8" cy="255" r="1.8" fill="#FFF0F7"/></g>
 <g><rect class="pl" style="animation-delay:1.50s" x="642.3" y="217" width="4.3" height="45" rx="2" fill="url(#bar)"/><circle cx="644.5" cy="214" r="1.8" fill="#FFF0F7"/></g>
 <text x="352" y="176" font-size="10" fill="#D81B7A" class="mono">&gt; rolos de tecido por semana</text>
-<text x="352" y="274" font-size="10" fill="#FFFFFF" class="mono">sequência: 2 dia(s) · Estilista em Ascensão</text>
+<text x="352" y="274" font-size="10" fill="#FFFFFF" class="mono">sequência: 0 dia(s) · Estilista em Ascensão</text>
 <rect x="490" y="292" width="20" height="30" fill="#4a3340"/><rect x="450" y="320" width="100" height="10" rx="5" fill="#4a3340"/>
 <rect x="380" y="335" width="240" height="9" rx="3" fill="#1d1219" stroke="#6a4a5a"/>
 <rect class="key" style="animation-delay:0.00s" x="384.0" y="337.5" width="8" height="4" rx="1.5"/>
